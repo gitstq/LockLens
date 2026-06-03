@@ -1,0 +1,10 @@
+github.com/gin-gonic/gin@v1.9.0 h1:KWDrhSbbm+VKEFkaLk4L0fOuTgK5sYFg0fQpLWmRd8=
+github.com/gin-gonic/gin@v1.9.0/go.mod h1:Pr8H/5cQnQD1i6hP5m8mPb0R0sS4j0K8mP7P8mP8mP0=
+github.com/go-playground/validator/v10@v10.11.1 h1:prVs1M1m6sNMsJSQoN0pJj2P8Kx0N0pJ8mP8mP8mP0=
+github.com/go-playground/validator/v10@v10.11.1/go.mod h1:8mN0P8Q0P8Q0P8Q0P8Q0P8Q0P8Q0P8Q0P8Q0P8Q0P8Q0=
+github.com/golang/protobuf@v1.5.3 h1:K8mQ8mN0P8Q0P8Q0P8Q0P8Q0P8Q0P8Q0P8Q0P8Q0P8Q0=
+github.com/json-iterator/go@v1.1.12 h1:PV8peI4a0ysnczrg+Ltx0B8m8e2P8Q0P8Q0P8Q0P8Q0=
+golang.org/x/net@v0.8.0 h1:Q8mQ8mN0P8Q0P8Q0P8Q0P8Q0P8Q0P8Q0P8Q0P8Q0P8Q0=
+golang.org/x/sys@v0.6.0 h1:Q8mQ8mN0P8Q0P8Q0P8Q0P8Q0P8Q0P8Q0P8Q0P8Q0P8Q0=
+golang.org/x/text@v0.8.0 h1:Q8mQ8mN0P8Q0P8Q0P8Q0P8Q0P8Q0P8Q0P8Q0P8Q0P8Q0=
+google.golang.org/protobuf@v1.29.1 h1:Q8mQ8mN0P8Q0P8Q0P8Q0P8Q0P8Q0P8Q0P8Q0P8Q0P8Q0=
